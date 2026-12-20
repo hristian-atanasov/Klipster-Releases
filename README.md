@@ -18,15 +18,17 @@ Installers for Klipster, a clipboard manager for Windows.
 Klipster checks this repository for a newer version about once a day, and
 offers it the next time its popup opens. Two controls change this:
 
-- **Options → "Check for updates automatically":** turns the daily check off.
+- **Settings → "Check for updates automatically":** turns the daily check off.
 - **About → "Check for Updates":** checks right away.
 
 ## Layout
 
-| Path | Holds |
-|---|---|
-| `installers/` | `Klipster-<version>.exe`, one per build |
-| `latest.json` | The newest build's manifest: `version`, `date`, `url` and `sha256` |
+The installers live only on the [releases](https://github.com/hristian-atanasov/Klipster-Releases/releases),
+not in the repository. Each release carries two assets:
 
-Each release carries its installer and `latest.json` as assets. Klipster reads
-`latest.json` from the release marked Latest.
+| Asset | Holds |
+|---|---|
+| `Klipster-<version>.exe` | The installer |
+| `latest.json` | The release's manifest: `version`, `date`, `url` and `sha256` |
+
+Klipster reads `latest.json` from the release marked Latest.

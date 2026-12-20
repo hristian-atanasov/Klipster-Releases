@@ -1,0 +1,3 @@
+# Build files the build-installer skill stages here before it publishes them as release assets
+installers/
+latest.json
